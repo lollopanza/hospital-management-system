@@ -1,0 +1,21 @@
+.shell {
+  display: flex;
+  min-height: 100vh;
+  background: var(--color-bg);
+}
+
+.content {
+  min-width: 0;
+  flex: 1;
+  min-height: 100vh;
+}
+
+@media (max-width: 760px) {
+  .shell {
+    display: block;
+  }
+
+  .content {
+    min-height: auto;
+  }
+}

@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+node_modules/
+*.log
+/database/backups/
+/hospital_db*.sql
+/backend/detail.message)
+/backend/{
